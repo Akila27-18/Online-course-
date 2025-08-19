@@ -1,0 +1,113 @@
+[
+  {
+    "model": "courses.instructor",
+    "pk": 1,
+    "fields": {
+      "name": "Dr. Alice Johnson",
+      "bio": "Expert in computer science with 10+ years of teaching experience."
+    }
+  },
+  {
+    "model": "courses.instructor",
+    "pk": 2,
+    "fields": {
+      "name": "Prof. Michael Smith",
+      "bio": "Data science researcher and industry consultant."
+    }
+  },
+  {
+    "model": "courses.course",
+    "pk": 1,
+    "fields": {
+      "title": "Introduction to Python",
+      "description": "Learn the basics of Python programming.",
+      "instructors": [1]
+    }
+  },
+  {
+    "model": "courses.course",
+    "pk": 2,
+    "fields": {
+      "title": "Data Science Fundamentals",
+      "description": "Covers statistics, Python libraries, and machine learning.",
+      "instructors": [1, 2]
+    }
+  },
+  {
+    "model": "courses.module",
+    "pk": 1,
+    "fields": {
+      "title": "Python Basics",
+      "course": 1
+    }
+  },
+  {
+    "model": "courses.module",
+    "pk": 2,
+    "fields": {
+      "title": "Object-Oriented Programming",
+      "course": 1
+    }
+  },
+  {
+    "model": "courses.module",
+    "pk": 3,
+    "fields": {
+      "title": "Statistics for Data Science",
+      "course": 2
+    }
+  },
+  {
+    "model": "courses.module",
+    "pk": 4,
+    "fields": {
+      "title": "Machine Learning Basics",
+      "course": 2
+    }
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 1,
+    "fields": {
+      "title": "Variables and Data Types",
+      "content": "Introduction to variables, numbers, and strings in Python.",
+      "module": 1
+    }
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 2,
+    "fields": {
+      "title": "Control Flow",
+      "content": "Learn about if statements, loops, and logical operators.",
+      "module": 1
+    }
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 3,
+    "fields": {
+      "title": "Classes and Objects",
+      "content": "Understanding OOP concepts in Python.",
+      "module": 2
+    }
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 4,
+    "fields": {
+      "title": "Descriptive Statistics",
+      "content": "Mean, median, mode, and standard deviation.",
+      "module": 3
+    }
+  },
+  {
+    "model": "courses.lesson",
+    "pk": 5,
+    "fields": {
+      "title": "Linear Regression",
+      "content": "A basic supervised learning algorithm.",
+      "module": 4
+    }
+  }
+]
